@@ -38,6 +38,9 @@ p{margin:0 0 14px}
 .ph{border:2px dashed var(--olive);background:repeating-linear-gradient(135deg,#F3F0E3,#F3F0E3 12px,#ECE8D5 12px,#ECE8D5 24px);border-radius:16px;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;color:var(--olive-d);font-size:14px;font-weight:600;min-height:220px}
 .ph.photo{aspect-ratio:16/10;min-height:0;width:100%;max-height:260px}
 @media(min-width:800px){.ph.photo{aspect-ratio:4/5;max-height:none}}
+.pic{border-radius:16px;overflow:hidden;width:100%;max-width:360px;margin:0 auto;aspect-ratio:4/5;background:var(--bg2);box-shadow:0 10px 28px rgba(62,74,39,.18)}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+@media(min-width:800px){.pic{max-width:none}}
 .ph.video{aspect-ratio:9/16;min-height:0;width:100%;max-width:300px;margin:0 auto}
 .ph.print{aspect-ratio:3/4;min-height:0}
 .pains{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:12px}
@@ -116,6 +119,11 @@ export function head({ title, description }) {
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${CONFIG.GTM_ID}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 `;
+}
+
+export function pic(name, alt, eager = false) {
+  const base = '/cp-le02/img/' + name;
+  return `<div class="pic"><img src="${base}-800.webp" srcset="${base}-480.webp 480w, ${base}-800.webp 800w" sizes="(min-width:800px) 480px, 360px" width="800" height="1200" alt="${alt}" decoding="async"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}></div>`;
 }
 
 export const FOOTER = `<footer><div class="wrap">Nathália Andrade · Psicóloga · CRP 2331-4 · © 2026</div></footer>`;

@@ -13,7 +13,7 @@ As duas grafias (`cp-le02` e `cp-Le02`) funcionam, com ou sem barra final.
 ## Pendências (editar em `src/config.mjs` e rodar `node src/build.mjs`)
 - `CHECKOUT_URL`: link novo da Hotmart. Vazio: os botões avisam que o link será liberado. Nunca usar o checkout do workshop antigo.
 - `LOTE`: hoje "Lote zero".
-- Fotos recentes (set/out 2026), vídeos e prints de alunas: hoje são espaços reservados visíveis.
+- Vídeos e prints de alunas: hoje são espaços reservados visíveis. Fotos da Nathália: em `img/` (WebP 480 e 800), usadas no hero, na bio e no obrigado.
 - Texto da bio: conferir com o texto atual da LP do CP-Le01.
 
 ## Publicação

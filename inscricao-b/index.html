@@ -48,6 +48,9 @@ p{margin:0 0 14px}
 .ph{border:2px dashed var(--olive);background:repeating-linear-gradient(135deg,#F3F0E3,#F3F0E3 12px,#ECE8D5 12px,#ECE8D5 24px);border-radius:16px;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;color:var(--olive-d);font-size:14px;font-weight:600;min-height:220px}
 .ph.photo{aspect-ratio:16/10;min-height:0;width:100%;max-height:260px}
 @media(min-width:800px){.ph.photo{aspect-ratio:4/5;max-height:none}}
+.pic{border-radius:16px;overflow:hidden;width:100%;max-width:360px;margin:0 auto;aspect-ratio:4/5;background:var(--bg2);box-shadow:0 10px 28px rgba(62,74,39,.18)}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+@media(min-width:800px){.pic{max-width:none}}
 .ph.video{aspect-ratio:9/16;min-height:0;width:100%;max-width:300px;margin:0 auto}
 .ph.print{aspect-ratio:3/4;min-height:0}
 .pains{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:12px}
@@ -125,7 +128,7 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
     <div class="price"><div class="l">Ingresso</div><div class="v">R$19,97<span class="t">Lote zero</span></div><div class="s">Se houver outro lote, o preço aumenta.</div></div>
     <p class="micro">Ao vivo com a Nathália Andrade, psicóloga.</p>
   </div>
-  <div class="ph photo" role="img" aria-label="Espaço reservado para foto recente da Nathália">Espaço reservado: foto recente da Nathália (setembro ou outubro de 2026)</div>
+  <div class="pic"><img src="/cp-le02/img/nathalia-sorriso-800.webp" srcset="/cp-le02/img/nathalia-sorriso-480.webp 480w, /cp-le02/img/nathalia-sorriso-800.webp 800w" sizes="(min-width:800px) 480px, 360px" width="800" height="1200" alt="Nathália Andrade, psicóloga" decoding="async" loading="lazy"></div>
 </div></section>
 
 <section class="alt"><div class="wrap narrow">
@@ -203,7 +206,7 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
 
 <section><div class="wrap">
   <div class="bio">
-    <div class="ph photo" role="img" aria-label="Espaço reservado para foto recente da Nathália">Espaço reservado: foto recente da Nathália (setembro ou outubro de 2026)</div>
+    <div class="pic"><img src="/cp-le02/img/nathalia-bio-800.webp" srcset="/cp-le02/img/nathalia-bio-480.webp 480w, /cp-le02/img/nathalia-bio-800.webp 800w" sizes="(min-width:800px) 480px, 360px" width="800" height="1200" alt="Nathália Andrade, psicóloga" decoding="async" loading="lazy"></div>
     <div>
       <div class="kicker">Quem conduz</div>
       <h2 style="margin-top:8px">Nathália Andrade</h2>

@@ -1,5 +1,5 @@
 import { CONFIG } from './config.mjs';
-import { head, FOOTER } from './shared.mjs';
+import { head, FOOTER, pic } from './shared.mjs';
 
 const TITLE = 'A sua vaga está garantida | Imersão Atraia Pacientes com IA';
 const DESC =
@@ -78,7 +78,7 @@ export function buildObrigado() {
       <span class="go">Responder a pesquisa ${arrow}</span>
     </a>
   </div>
-  <div class="ph photo" role="img" aria-label="Espaço reservado para foto recente da Nathália">Espaço reservado: foto recente da Nathália (setembro ou outubro de 2026)</div>
+  ${pic('nathalia-obrigado','Nathália Andrade, psicóloga', true)}
 </div></section>
 
 <section class="alt before"><div class="wrap">

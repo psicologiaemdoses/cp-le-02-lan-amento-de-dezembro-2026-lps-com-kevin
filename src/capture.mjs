@@ -1,5 +1,5 @@
 import { CONFIG } from './config.mjs';
-import { head, FOOTER, WA_BUTTON, captureScript } from './shared.mjs';
+import { head, FOOTER, WA_BUTTON, captureScript, pic } from './shared.mjs';
 
 const TITLE = 'Imersão Atraia Pacientes com IA | 13/12, ao vivo';
 const DESC =
@@ -91,7 +91,7 @@ export function buildCapture(v) {
     ${priceCard}
     <p class="micro">Ao vivo com a Nathália Andrade, psicóloga.</p>
   </div>
-  <div class="ph photo" role="img" aria-label="Espaço reservado para foto recente da Nathália">Espaço reservado: foto recente da Nathália (setembro ou outubro de 2026)</div>
+  ${pic('nathalia-sorriso','Nathália Andrade, psicóloga')}
 </div></section>
 
 <section class="alt"><div class="wrap narrow">
@@ -166,7 +166,7 @@ export function buildCapture(v) {
 
 <section><div class="wrap">
   <div class="bio">
-    <div class="ph photo" role="img" aria-label="Espaço reservado para foto recente da Nathália">Espaço reservado: foto recente da Nathália (setembro ou outubro de 2026)</div>
+    ${pic('nathalia-bio','Nathália Andrade, psicóloga')}
     <div>
       <div class="kicker">Quem conduz</div>
       <h2 style="margin-top:8px">Nathália Andrade</h2>
