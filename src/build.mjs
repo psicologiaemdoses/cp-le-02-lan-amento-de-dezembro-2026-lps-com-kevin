@@ -18,7 +18,10 @@ for (const [slug, html] of Object.entries(pages)) {
 }
 
 const worker = `// Gerado por src/build.mjs. Não edite à mão.
-const PAGES = ${JSON.stringify(pages)};
+// Serve as páginas do repositório público (branch main) com cache de borda curto.
+// Subir um commit no main publica a mudança em até ~2 minutos.
+const BASE = 'https://raw.githubusercontent.com/psicologiaemdoses/cp-le-02-lan-amento-de-dezembro-2026-lps-com-kevin/main/';
+const SLUGS = ${JSON.stringify(Object.keys(pages))};
 const HEADERS = {
   'content-type': 'text/html; charset=utf-8',
   'x-robots-tag': 'noindex, nofollow',
@@ -30,17 +33,19 @@ export default {
       return new Response('Method not allowed', { status: 405 });
     }
     const url = new URL(request.url);
-    // Aceita cp-le02 e cp-Le02 (e qualquer caixa), com ou sem barra final
+    // Aceita cp-le02 e cp-Le02 (qualquer caixa), com ou sem barra final
     const path = url.pathname.toLowerCase().replace(/\\/+$/, '');
     const m = path.match(/^\\/cp-le02\\/([a-z0-9-]+)$/);
-    const html = m && PAGES[m[1]];
-    if (!html) {
+    const slug = m && SLUGS.includes(m[1]) ? m[1] : null;
+    if (!slug) {
       return new Response('Página não encontrada', {
         status: 404,
         headers: { 'content-type': 'text/plain; charset=utf-8', 'x-robots-tag': 'noindex, nofollow' },
       });
     }
-    return new Response(request.method === 'HEAD' ? null : html, { headers: HEADERS });
+    const origin = await fetch(BASE + slug + '/index.html', { cf: { cacheTtl: 120, cacheEverything: true } });
+    if (!origin.ok) return new Response('Página indisponível', { status: 503, headers: { 'x-robots-tag': 'noindex, nofollow' } });
+    return new Response(request.method === 'HEAD' ? null : origin.body, { headers: HEADERS });
   },
 };
 `;
