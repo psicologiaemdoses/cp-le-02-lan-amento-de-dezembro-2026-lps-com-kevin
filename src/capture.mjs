@@ -78,8 +78,8 @@ export function buildCapture(v) {
   const d = VARIANTS[v];
   return `${head({ title: TITLE, description: DESC })}
 <main>
-<section class="hero"><div class="wrap grid">
-  <div>
+<section class="hero cap-hero"><div class="wrap grid">
+  <div class="hero-txt">
     <div class="kicker">Imersão Atraia Pacientes com IA · domingo, 13/12 · das 14h às 17h · ao vivo</div>
     <p class="open">${d.abertura}</p>
     <h1>Imersão Atraia Pacientes com IA</h1>

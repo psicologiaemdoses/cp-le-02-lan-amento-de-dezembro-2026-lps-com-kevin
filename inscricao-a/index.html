@@ -108,6 +108,29 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
 .wa.hide{opacity:0;pointer-events:none;transform:translateY(10px)}
 .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:10px;font-size:15px;opacity:0;pointer-events:none;transition:all .25s;z-index:60;max-width:90vw;text-align:center}
 .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+@media(min-width:1024px){
+.cap-hero{position:relative;min-height:100svh;padding:clamp(24px,5vh,64px) 0;display:flex;align-items:center;overflow:hidden}
+.cap-hero .grid{width:90%;max-width:1440px;padding:0;margin:0 auto;display:block}
+.cap-hero .hero-txt{container-type:inline-size;width:58%;padding-right:clamp(24px,3vw,56px);display:grid;grid-template-columns:minmax(310px,400px) auto;column-gap:clamp(14px,1.6vw,24px);justify-content:start;align-content:center;position:relative;z-index:2}
+.cap-hero .kicker{grid-column:1/-1;white-space:nowrap;font-size:clamp(11px,2cqw,13px);letter-spacing:.06em;margin:0}
+.cap-hero .open{grid-column:1/-1;font-size:clamp(19px,min(4.2cqw,3.6vh),30px);line-height:1.28;margin:clamp(8px,1.8vh,18px) 0 clamp(6px,1.4vh,14px);text-wrap:balance}
+.cap-hero h1{grid-column:1/-1;font-size:clamp(32px,min(8.1cqw,8.6vh),72px);line-height:1.08;margin:0 0 clamp(8px,1.8vh,18px);text-wrap:balance}
+.cap-hero .sub{grid-column:1/-1;font-size:clamp(16px,min(3.1cqw,2.7vh),21px);line-height:1.5;margin:0 0 clamp(4px,1vh,10px);max-width:34em}
+.cap-hero .date{grid-column:1/-1;font-size:clamp(15px,2.4vh,17px);margin:0 0 clamp(10px,2.2vh,22px)}
+.cap-hero .btn{grid-column:1;grid-row:6;align-self:center;display:block;width:100%;min-width:0;max-width:400px;border:0;border-radius:14px;padding:clamp(13px,2.1vh,19px) clamp(16px,2vw,28px);font-size:clamp(15px,2.1vh,17px);box-shadow:0 10px 24px -10px rgba(154,120,41,.55)}
+.cap-hero .btn:hover{transform:translateY(-1px);box-shadow:0 14px 26px -10px rgba(154,120,41,.6)}
+.cap-hero .under{grid-column:1/-1;grid-row:7;font-size:15px;margin:clamp(8px,1.4vh,14px) 0 0}
+.cap-hero .price{grid-column:2;grid-row:6;align-self:center;margin:0;padding:clamp(8px,1.5vh,14px) clamp(14px,1.4vw,20px);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 28px -14px rgba(62,74,39,.28);width:max-content;max-width:300px}
+.cap-hero .price .l{font-size:12px;line-height:1.3}
+.cap-hero .price .v{font-size:clamp(26px,min(2.4vw,4.6vh),36px);white-space:nowrap}
+.cap-hero .price .s{font-size:15px;line-height:1.35;margin-top:2px}
+.cap-hero .rec{grid-column:1/-1;font-size:15px;line-height:1.5;color:var(--muted);background:none;border:0;border-left:2px solid rgba(91,107,58,.4);border-radius:0;padding:2px 0 2px 14px;margin:clamp(12px,2.4vh,24px) 0 0;max-width:40em}
+.cap-hero .micro{grid-column:1/-1;font-size:15px;margin:clamp(6px,1.2vh,12px) 0 0}
+@media(max-width:1199px){.cap-hero .hero-txt{grid-template-columns:minmax(240px,400px) auto}.cap-hero .price{max-width:250px}}
+.cap-hero .pic{position:absolute;z-index:1;top:0;right:0;bottom:0;left:auto;width:calc(.42*min(90vw,1440px) + (100vw - min(90vw,1440px))/2);max-width:none;margin:0;aspect-ratio:auto;border-radius:0;box-shadow:none;background:#3a1410}
+.cap-hero .pic img{object-position:50% 28%}
+.cap-hero .pic::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,var(--bg) 0%,rgba(250,247,240,.88) 7%,rgba(250,247,240,.45) 18%,rgba(250,247,240,0) 36%)}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -115,8 +138,8 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W4N7VFD9" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <main>
-<section class="hero"><div class="wrap grid">
-  <div>
+<section class="hero cap-hero"><div class="wrap grid">
+  <div class="hero-txt">
     <div class="kicker">Imersão Atraia Pacientes com IA · domingo, 13/12 · das 14h às 17h · ao vivo</div>
     <p class="open">A IA está aí. Quem aprende a usar a seu favor sai na frente.</p>
     <h1>Imersão Atraia Pacientes com IA</h1>
