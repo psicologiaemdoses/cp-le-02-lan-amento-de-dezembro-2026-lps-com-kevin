@@ -3,12 +3,14 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildCapture } from './capture.mjs';
+import { buildCaptureC } from './capture-c.mjs';
 import { buildObrigado } from './obrigado.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const pages = {
   'inscricao-a': buildCapture('a'),
   'inscricao-b': buildCapture('b'),
+  'inscricao-c': buildCaptureC(),
   'boas-vindas-a-vdobg': buildObrigado(),
 };
 

@@ -1,18 +1,18 @@
 import { CONFIG } from './config.mjs';
 import { head, FOOTER, WA_BUTTON, captureScript, pic } from './shared.mjs';
 
-const TITLE = 'Imersão Atraia Pacientes com IA | 13/12, ao vivo';
-const DESC =
+export const TITLE = 'Imersão Atraia Pacientes com IA | 13/12, ao vivo';
+export const DESC =
   'Aprenda a atrair pacientes e clientes que pagam o valor da sua sessão, usando a IA a seu favor. Domingo, 13/12, das 14h às 17h, ao vivo.';
 const LOTE = CONFIG.LOTE;
 const lotePart = LOTE.toLowerCase();
-const CTA = 'Quero garantir o meu ingresso';
+export const CTA = 'Quero garantir o meu ingresso';
 
-const buy = (id) => `<a class="btn" href="#oferta" data-buy="${id}">${CTA}</a>`;
-const garantiaLinha = `<p class="under">Garantia de 7 dias · Pagamento seguro pela Hotmart</p>`;
-const priceCard = `<div class="price"><div class="l">Ingresso</div><div class="v">R$19,97<span class="t">${LOTE}</span></div></div>`;
+export const buy = (id) => `<a class="btn" href="#oferta" data-buy="${id}">${CTA}</a>`;
+export const garantiaLinha = `<p class="under">Garantia de 7 dias · Pagamento seguro pela Hotmart</p>`;
+export const priceCard = `<div class="price"><div class="l">Ingresso</div><div class="v">R$19,97<span class="t">${LOTE}</span></div></div>`;
 
-const VARIANTS = {
+export const VARIANTS = {
   a: {
     heroPic: 'nathalia-sorriso',
     abertura: 'A IA está aí. Quem aprende a usar a seu favor sai na frente.',
