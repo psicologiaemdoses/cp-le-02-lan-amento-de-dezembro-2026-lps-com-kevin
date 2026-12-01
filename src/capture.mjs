@@ -174,7 +174,7 @@ export function buildCapture(v) {
       <p><strong>Psicóloga</strong></p>
       <ul>
         <li>Especialização em TCC</li>
-        <li>MBA em andamento na USP</li>
+        <li>Cursando MBA na USP em Gestão de Negócios Digitais e Inteligência Artificial</li>
         <li>Mais de seis anos no digital</li>
         <li>Mais de 1.500 alunas</li>
       </ul>
