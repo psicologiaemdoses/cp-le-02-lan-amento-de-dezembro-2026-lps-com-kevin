@@ -73,9 +73,9 @@ body.cap-c .wa{background:#0F1B3D}
 .cc-hero .rec{color:#E9DFC8;background:none;border:0;border-left:3px solid var(--g);border-radius:0;padding:2px 0 2px 14px;margin:clamp(10px,2vh,18px) 0 0;font-size:15px;line-height:1.5;max-width:40em}
 .cc-hero .micro{color:#D9CDB5;margin:8px 0 0}
 .cc-pic{position:relative;justify-self:end;height:min(calc(100svh - 38px),800px);aspect-ratio:710/960;width:auto;max-width:100%}
-.cc-pic .ph{position:absolute;inset:0;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 26%,#000 74%,transparent 100%),linear-gradient(180deg,transparent 0,#000 14%,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 26%,#000 74%,transparent 100%),linear-gradient(180deg,transparent 0,#000 14%,#000 70%,transparent 100%);mask-composite:intersect}
-.cc-pic .ph{overflow:hidden}
-.cc-pic img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.07)}
+.cc-pic .pz{position:absolute;inset:0;overflow:hidden}
+
+.cc-pic img{width:100%;height:100%;object-fit:cover;display:block}
 /* baloes */
 .bal{position:absolute;z-index:3;max-width:48%;padding:10px 14px;border-radius:16px 16px 16px 4px;background:#fff;color:#2B2A24;font-size:clamp(12.5px,1.05vw,15px);font-weight:600;line-height:1.3;box-shadow:0 14px 28px -12px rgba(0,0,0,.55);animation:ccf 6s ease-in-out infinite}
 .bal small{display:block;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:#1B3A8A;margin-bottom:3px;font-weight:700}
@@ -185,17 +185,20 @@ body.cap-c .wa{background:#0F1B3D}
 body.cap section.cc-hero{padding:0}
 @media(max-width:1023px){
 body.cap-c{--w:min(100vw,520px)}
-.cc-grid{display:block;padding:0 20px;min-height:0;max-width:680px}
-.cc-pic{position:absolute;left:50%;top:0;transform:translateX(-50%);height:auto;width:var(--w);aspect-ratio:710/960;z-index:0}
-.cc-pic .ph{-webkit-mask-image:linear-gradient(180deg,#000 0,#000 52%,transparent 96%),linear-gradient(90deg,transparent 0,#000 24%,#000 80%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 0,#000 52%,transparent 96%),linear-gradient(90deg,transparent 0,#000 24%,#000 80%,transparent 100%);mask-composite:intersect}
-.cc-txt{padding:calc(var(--w)*1.04) 0 34px;display:flex;flex-direction:column}
-.cc-hero .kicker{position:absolute;top:12px;left:0;right:0;font-size:10.5px;line-height:1.4;text-shadow:0 1px 8px rgba(0,0,0,.7);margin:0}
+.cc-grid{display:block;padding:0;min-height:0;max-width:680px}
+.cc-pic{position:relative;order:-1;margin:0 auto;height:auto;width:var(--w);aspect-ratio:1/1.03;z-index:0}
+.cc-grid{display:flex;flex-direction:column;align-items:stretch;position:relative}
+.cc-pic img{object-position:50% 0}
+
+.cc-txt{padding:22px 20px 34px;display:flex;flex-direction:column}
+.cc-hero .kicker{position:absolute;top:12px;left:20px;right:20px;font-size:10.5px;line-height:1.4;text-shadow:0 1px 8px rgba(0,0,0,.7);margin:0}
 .cc-hero h1{font-size:clamp(30px,8.6vw,52px)}
 .cc-hero .open{font-size:clamp(17px,4.8vw,24px)}
 .cc-act{display:block}
 .cc-hero .btn{display:block;width:100%;flex:none}
 .cc-hero .price{display:block;margin-top:20px;width:100%}
-.cc-txt{position:relative;z-index:2}
+.cc-txt{position:static}
+.cc-hero .kicker{z-index:3}
 .bal{font-size:12.5px;padding:8px 11px;max-width:44%}
 .bal.b1{right:2%;top:11%;min-width:0;max-width:42%}
 .bal.b2{left:1%;top:17%;max-width:31%;font-size:11.5px;padding:7px 9px}
@@ -277,7 +280,7 @@ export function buildCaptureC() {
       <p class="micro">Ao vivo com a Nathália Andrade, psicóloga.</p>
     </div>
     <div class="cc-pic">
-      <div class="ph">${img('nathalia-c-hero', 'Nathália Andrade dando aula ao vivo', { eager: true, w: 710, w2: 480 })}</div>
+      <div class="pz">${img('nathalia-c-hero', 'Nathália Andrade dando aula ao vivo', { eager: true, w: 710, w2: 480 })}</div>
       <div class="bal b1"><small>Pedido</small><span id="hero-type" data-text="faz um post sobre ansiedade.">faz um post sobre ansiedade.</span></div>
       <div class="bal b2"><small>Pedido genérico</small>um texto que serve para qualquer pessoa.</div>
       <div class="bal b3"><small>Pedido com contexto</small>um texto que só você escreveria.</div>
