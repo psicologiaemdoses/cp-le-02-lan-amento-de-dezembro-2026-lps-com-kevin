@@ -106,13 +106,10 @@ export function buildCapture(v) {
 <section class="t-olive"><div class="wrap">
   <h2 style="text-align:center">O que as alunas dizem depois de aplicar o que aprenderam.</h2>
   <div class="videos">
-    <figure style="margin:0"><div class="ph video">Espaço reservado: vídeo de aluna 1 (vertical, sem som automático)</div><figcaption>Legenda do vídeo 1</figcaption></figure>
-    <figure style="margin:0"><div class="ph video">Espaço reservado: vídeo de aluna 2 (vertical, sem som automático)</div><figcaption>Legenda do vídeo 2</figcaption></figure>
-    <figure style="margin:0"><div class="ph video">Espaço reservado: vídeo de aluna 3 (vertical, sem som automático)</div><figcaption>Legenda do vídeo 3</figcaption></figure>
+    ${[['juliana','Juliana'],['ronisy','Ronisy'],['camila','Camila']].map(([k,n]) => `<figure style="margin:0"><video controls playsinline preload="none" poster="/cp-le02/img/feedback-video-${k}.webp" src="https://cdn.jsdelivr.net/gh/psicologiaemdoses/cp-le-02-lan-amento-de-dezembro-2026-lps-com-kevin@main/vid/${k}.mp4" aria-label="Depoimento da ${n}"></video><figcaption>${n}</figcaption></figure>`).join('\n    ')}
   </div>
   <div class="prints">
-    <div class="ph print">Espaço reservado: print de feedback 1</div><div class="ph print">Espaço reservado: print de feedback 2</div>
-    <div class="ph print">Espaço reservado: print de feedback 3</div><div class="ph print">Espaço reservado: print de feedback 4</div>
+    ${[1,2,3,4].map((i) => `<img src="/cp-le02/img/feedback-print-${i}.webp" alt="Print de feedback de aluna ${i}" loading="lazy">`).join('')}
   </div>
   <p class="aviso">Resultados variam de pessoa para pessoa e não são garantidos.</p>
 </div></section>
