@@ -76,7 +76,7 @@ const VARIANTS = {
 
 export function buildCapture(v) {
   const d = VARIANTS[v];
-  return `${head({ title: TITLE, description: DESC })}
+  return `${head({ title: TITLE, description: DESC }).replace('<body>', '<body class="cap">')}
 <main>
 <section class="hero cap-hero"><div class="wrap grid">
   <div class="hero-txt">
@@ -91,17 +91,17 @@ export function buildCapture(v) {
     ${priceCard}
     <p class="micro">Ao vivo com a Nathália Andrade, psicóloga.</p>
   </div>
-  ${pic('nathalia-sorriso','Nathália Andrade, psicóloga')}
+  ${pic('nathalia-sorriso','Nathália Andrade, psicóloga', true)}
 </div></section>
 
-<section class="alt"><div class="wrap narrow">
+<section class="alt t-light"><div class="wrap narrow">
   <h2>Você já pensou alguma dessas frases?</h2>
   <ul class="pains">${d.dores.map((t) => `<li>${t}</li>`).join('')}</ul>
   <p class="close-line">Se você se viu em alguma delas, essa tarde foi pensada para você.</p>
   ${buy('dores')}
 </div></section>
 
-<section><div class="wrap">
+<section class="t-olive"><div class="wrap">
   <h2 style="text-align:center">O que as alunas dizem depois de aplicar o que aprenderam.</h2>
   <div class="videos">
     <figure style="margin:0"><div class="ph video">Espaço reservado: vídeo de aluna 1 (vertical, sem som automático)</div><figcaption>Legenda do vídeo 1</figcaption></figure>
@@ -115,17 +115,17 @@ export function buildCapture(v) {
   <p class="aviso">Resultados variam de pessoa para pessoa e não são garantidos.</p>
 </div></section>
 
-<section class="alt"><div class="wrap narrow">
+<section class="alt t-light"><div class="wrap narrow">
   <h2>${d.problemaTitulo}</h2>
   ${d.problema}
 </div></section>
 
-<section><div class="wrap narrow">
+<section class="t-wine"><div class="wrap narrow">
   <h2>Dezembro é o mês de decidir janeiro</h2>
   <p>Seu janeiro pode começar organizado. Comece 2027 já captando pacientes e clientes. Dezembro ainda dá tempo de decidir como o ano começa, e quem aprende antes do fim do ano chega em janeiro sabendo o que postar.</p>
 </div></section>
 
-<section class="alt"><div class="wrap">
+<section class="alt t-light"><div class="wrap">
   <h2>O que você leva em uma tarde</h2>
   <div class="cards two">
     <div class="card"><h3>A IA ao vivo</h3><p>Veja o mesmo pedido, sem contexto e com contexto, e entenda por que um texto serve para qualquer psicóloga e o outro só você escreveria.</p></div>
@@ -135,12 +135,12 @@ export function buildCapture(v) {
   </div>
 </div></section>
 
-<section><div class="wrap narrow">
+<section class="t-olive"><div class="wrap narrow">
   <h2>Não pode ao vivo?</h2>
   <p>Se o horário não funciona para você, adicione o Kit conteúdo sem cara de IA na hora da compra: o seu perfil pronto para a IA escrever como você, pedidos prontos para criar conteúdo em minutos e o acesso vitalício à gravação da imersão, por R$97,97 (de R$247,97). O ingresso sozinho dá acesso à aula ao vivo, sem a gravação.</p>
 </div></section>
 
-<section class="alt"><div class="wrap narrow">
+<section class="alt t-light"><div class="wrap narrow">
   <h2>Quantos pacientes ou clientes você precisa?</h2>
   <div class="calc">
     <div><label for="c-meta">Quanto quer fechar por mês (R$)</label><input id="c-meta" type="number" inputmode="decimal" min="0" value="6000"></div>
@@ -152,19 +152,19 @@ export function buildCapture(v) {
   <div style="margin-top:24px">${buy('calculadora')}</div>
 </div></section>
 
-<section><div class="wrap narrow">
+<section class="t-wine"><div class="wrap narrow">
   <h2>Eu não vou te ensinar a ter agenda cheia. Eu não desejo isso para você.</h2>
   <p>Desejo que você atenda quem você quer atender, no seu ritmo, pelo valor que sustenta o seu trabalho. Isso começa em ser encontrada por quem pode pagar o valor da sua sessão, com um conteúdo que tem a sua cara.</p>
   <p>É possível cobrar R$300 por sessão. É possível chegar a 5, 10, 15 mil por mês com atendimentos particulares. Essas são possibilidades que existem na nossa profissão, e a imersão não promete esse número para ninguém. O que ela entrega é um caminho e um plano.</p>
 </div></section>
 
-<section class="alt"><div class="wrap narrow">
+<section class="alt t-light"><div class="wrap narrow">
   <h2>Para quem é</h2>
   <p>É para você que atende e quer cobrar melhor, e também para quem está começando e quer entender o caminho antes de seguir sozinha. Vale para psicólogas e terapeutas, de qualquer abordagem, que já postam ou ainda não.</p>
   <p>Não é para quem busca fórmula mágica nem promessa de número, e nem para quem não pretende aplicar o que aprender.</p>
 </div></section>
 
-<section><div class="wrap">
+<section class="t-olive"><div class="wrap">
   <div class="bio">
     ${pic('nathalia-bio','Nathália Andrade, psicóloga')}
     <div>
@@ -182,7 +182,7 @@ export function buildCapture(v) {
   </div>
 </div></section>
 
-<section class="alt"><div class="wrap narrow">
+<section class="alt t-light"><div class="wrap narrow">
   <h2>Programação</h2>
   <p><strong>Domingo, 13/12, das 14h às 17h, ao vivo.</strong></p>
   <ul class="sched">
@@ -196,7 +196,7 @@ export function buildCapture(v) {
   </ul>
 </div></section>
 
-<section id="oferta"><div class="wrap narrow">
+<section id="oferta" class="t-wine"><div class="wrap narrow">
   <div class="offer">
     <h2 style="margin-bottom:6px">Ingresso: R$19,97 no ${lotePart}.</h2>
     <p>Se houver outro lote, o preço aumenta.</p>
@@ -209,12 +209,12 @@ export function buildCapture(v) {
   </div>
 </div></section>
 
-<section class="alt"><div class="wrap narrow faq">
+<section class="alt t-light"><div class="wrap narrow faq">
   <h2>Perguntas frequentes</h2>
   ${d.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('\n  ')}
 </div></section>
 
-<section class="final"><div class="wrap narrow">
+<section class="final t-olive"><div class="wrap narrow">
   <h2>Domingo, 13/12, <span class="hl">das 14h às 17h.</span></h2>
   <p>${d.fechamento}</p>
   ${buy('fechamento')}
@@ -222,6 +222,7 @@ export function buildCapture(v) {
   <div class="price"><div class="l">Ingresso</div><div class="v">R$19,97<span class="t">${LOTE}</span></div><div class="s">Se houver outro lote, o preço aumenta.</div></div>
 </div></section>
 </main>
+<div class="bar" id="bar" aria-hidden="true"><div class="p"><small>Ingresso</small><b>R$19,97</b></div><a class="btn" href="#oferta" data-buy="barra" data-bar tabindex="-1">${CTA}</a></div>
 ${FOOTER}
 ${WA_BUTTON}
 ${captureScript()}

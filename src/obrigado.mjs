@@ -8,7 +8,7 @@ const DESC =
 const EXTRA_CSS = `
 .ty{padding:36px 0 56px}
 .ty .grid{display:grid;gap:34px}
-@media(min-width:900px){.ty .grid{grid-template-columns:1.2fr .8fr;align-items:start;gap:52px}}
+@media(min-width:900px){.ty .grid{max-width:760px}}
 .seal-ok{display:inline-flex;align-items:center;gap:8px;background:var(--olive-d);color:#F7F3E6;font-weight:700;font-size:14px;letter-spacing:.04em;padding:8px 14px;border-radius:10px}
 .seal-ok svg{width:18px;height:18px;fill:none;stroke:var(--gold-l);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 .ty .small{font-size:13px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--olive);margin:22px 0 10px}
@@ -27,6 +27,10 @@ const EXTRA_CSS = `
 .step.main .lab{color:var(--gold-l)}
 .step.main h2{color:#fff}
 .step.main .go{border-top-color:rgba(255,255,255,.25);color:var(--gold-l)}
+.step.survey .go{border:0;margin-top:18px;padding:17px 20px;border-radius:14px;background:#15913F;color:#fff;font-size:17px;box-shadow:0 10px 22px -10px rgba(21,145,63,.8);animation:pulse 1.9s ease-out infinite}
+.step.survey:hover .go{background:#12803A}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(21,145,63,.55),0 10px 22px -10px rgba(21,145,63,.8);transform:scale(1)}50%{transform:scale(1.025)}70%{box-shadow:0 0 0 16px rgba(21,145,63,0),0 10px 22px -10px rgba(21,145,63,.8)}100%{box-shadow:0 0 0 0 rgba(21,145,63,0),0 10px 22px -10px rgba(21,145,63,.8);transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.step.survey .go{animation:none}}
 .before h2{font-size:clamp(24px,5vw,32px);margin-bottom:18px}
 .bgrid{display:grid;gap:14px}
 @media(min-width:760px){.bgrid{grid-template-columns:repeat(3,1fr)}}
@@ -70,7 +74,7 @@ export function buildObrigado() {
       <span class="go">Entrar no grupo do WhatsApp ${arrow}</span>
     </a>
 
-    <a class="step" href="${CONFIG.PESQUISA_URL}" target="_blank" rel="noopener" data-cta="pesquisa">
+    <a class="step survey" href="${CONFIG.PESQUISA_URL}" target="_blank" rel="noopener" data-cta="pesquisa">
       <span class="ico">2</span>
       <span class="lab">Passo 2</span>
       <h2>Responda a pesquisa (2 minutos)</h2>
@@ -78,7 +82,6 @@ export function buildObrigado() {
       <span class="go">Responder a pesquisa ${arrow}</span>
     </a>
   </div>
-  ${pic('nathalia-obrigado','Nathália Andrade, psicóloga', true)}
 </div></section>
 
 <section class="alt before"><div class="wrap">
