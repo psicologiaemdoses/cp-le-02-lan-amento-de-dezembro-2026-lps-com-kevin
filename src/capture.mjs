@@ -136,7 +136,9 @@ export function buildCapture(v) {
 
 <section class="t-olive"><div class="wrap narrow">
   <h2>Não pode ao vivo?</h2>
-  <p>Se o horário não funciona para você, adicione o Kit conteúdo sem cara de IA na hora da compra: o seu perfil pronto para a IA escrever como você, pedidos prontos para criar conteúdo em minutos e o acesso vitalício à gravação da imersão, por R$97,97 (de R$247,97). O ingresso sozinho dá acesso à aula ao vivo, sem a gravação.</p>
+  <p>Se o horário não funciona para você, adicione o Kit conteúdo sem cara de IA na hora da compra:</p>
+  <ul class="kit"><li>o seu perfil pronto para a IA escrever como você</li><li>pedidos prontos para criar conteúdo em minutos</li><li>acesso vitalício à gravação da imersão de R$247,97 por R$97,97.</li></ul>
+  <p>O ingresso sozinho dá acesso à aula ao vivo, sem a gravação.</p>
 </div></section>
 
 <section class="alt t-light"><div class="wrap narrow">
@@ -200,8 +202,10 @@ export function buildCapture(v) {
     <h2 style="margin-bottom:6px">Ingresso: R$19,97 no ${lotePart}.</h2>
     <h3>O que o ingresso inclui</h3>
     <p>A imersão ao vivo, os exercícios durante a aula, a sua primeira semana de conteúdo feita ao longo da tarde e o link de acesso enviado por e-mail depois da compra.</p>
-    <h3>Não pode assistir ao vivo?</h3>
-    <p>Adicione o Kit conteúdo sem cara de IA na hora da compra: o seu perfil pronto para a IA escrever como você, pedidos prontos para criar conteúdo em minutos e o acesso vitalício à gravação da imersão, por R$97,97 (de R$247,97). O ingresso sozinho dá acesso à aula ao vivo, sem a gravação.</p>
+    <h3>Não pode ao vivo?</h3>
+    <p>Se o horário não funciona para você, adicione o Kit conteúdo sem cara de IA na hora da compra:</p>
+    <ul class="kit"><li>o seu perfil pronto para a IA escrever como você</li><li>pedidos prontos para criar conteúdo em minutos</li><li>acesso vitalício à gravação da imersão de R$247,97 por R$97,97.</li></ul>
+    <p>O ingresso sozinho dá acesso à aula ao vivo, sem a gravação.</p>
     <div class="seals"><span class="seal">Garantia: 7 dias, pela Hotmart</span><span class="seal">Pagamento seguro pela Hotmart</span></div>
     <div style="margin-top:18px">${buy('oferta')}</div>
   </div>

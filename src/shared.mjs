@@ -49,6 +49,9 @@ p{margin:0 0 14px}
 .videos{display:grid;gap:22px;margin-bottom:28px}
 .videos figcaption{font-size:14px;color:var(--muted);text-align:center;margin-top:8px}
 .videos video{width:100%;max-width:300px;aspect-ratio:9/16;object-fit:cover;background:#000;border-radius:16px;display:block;margin:0 auto}
+.kit{list-style:none;margin:6px 0 14px;padding:0;display:grid;gap:8px}
+.kit li{position:relative;padding-left:28px;line-height:1.45}
+.kit li::before{content:'✓';position:absolute;left:0;top:0;font-weight:800;color:var(--g,#D4A847)}
 .prints{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:560px;margin:0 auto 20px;align-items:start}
 .prints img{width:100%;height:auto;border-radius:14px;display:block;background:#fff}
 @media(max-width:559px){.prints{grid-template-columns:1fr}}
