@@ -14,6 +14,7 @@ const priceCard = `<div class="price"><div class="l">Ingresso</div><div class="v
 
 const VARIANTS = {
   a: {
+    heroPic: 'nathalia-sorriso',
     abertura: 'A IA está aí. Quem aprende a usar a seu favor sai na frente.',
     dores: [
       'Eu crio conteúdo todo dia e parece que estou falando sozinha.',
@@ -46,6 +47,7 @@ const VARIANTS = {
     fechamento: 'Uma tarde para aprender a atrair pacientes e clientes que pagam o valor da sua sessão, usando a IA a seu favor.',
   },
   b: {
+    heroPic: 'nathalia-b-hero',
     abertura: 'Foque em atender. A IA ajuda você a ser encontrada.',
     dores: [
       'Eu trabalho muito e não tenho tempo para criar conteúdo.',
@@ -76,7 +78,7 @@ const VARIANTS = {
 
 export function buildCapture(v) {
   const d = VARIANTS[v];
-  return `${head({ title: TITLE, description: DESC }).replace('<body>', '<body class="cap">')}
+  return `${head({ title: TITLE, description: DESC }).replace('<body>', `<body class="cap${v === 'b' ? ' cap-b' : ''}">`)}
 <main>
 <section class="hero cap-hero"><div class="wrap grid">
   <div class="hero-txt">
@@ -91,7 +93,7 @@ export function buildCapture(v) {
     ${priceCard}
     <p class="micro">Ao vivo com a Nathália Andrade, psicóloga.</p>
   </div>
-  ${pic('nathalia-sorriso','Nathália Andrade, psicóloga', true)}
+  ${pic(d.heroPic,'Nathália Andrade, psicóloga', true)}
 </div></section>
 
 <section class="alt t-light"><div class="wrap narrow">

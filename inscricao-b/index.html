@@ -127,14 +127,134 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
 .cap-hero .rec{grid-column:1/-1;font-size:15px;line-height:1.5;color:var(--muted);background:none;border:0;border-left:2px solid rgba(91,107,58,.4);border-radius:0;padding:2px 0 2px 14px;margin:clamp(12px,2.4vh,24px) 0 0;max-width:40em}
 .cap-hero .micro{grid-column:1/-1;font-size:15px;margin:clamp(6px,1.2vh,12px) 0 0}
 @media(max-width:1199px){.cap-hero .hero-txt{grid-template-columns:minmax(240px,400px) auto}.cap-hero .price{max-width:250px}}
-.cap-hero .pic{position:absolute;z-index:1;top:0;right:0;bottom:0;left:auto;width:calc(.42*min(90vw,1440px) + (100vw - min(90vw,1440px))/2);max-width:none;margin:0;aspect-ratio:auto;border-radius:0;box-shadow:none;background:#3a1410}
+.cap-hero .pic{position:absolute;z-index:1;top:0;right:0;bottom:0;left:auto;width:calc(.42*min(90vw,1440px) + (100vw - min(90vw,1440px))/2);max-width:none;margin:0;aspect-ratio:auto;border-radius:0;box-shadow:none;background:var(--hb)}
 .cap-hero .pic img{object-position:50% 28%}
-.cap-hero .pic::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,var(--bg) 0%,rgba(250,247,240,.88) 7%,rgba(250,247,240,.45) 18%,rgba(250,247,240,0) 36%)}
+.cap-hero .pic::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgb(var(--hb-rgb)) 0%,rgba(var(--hb-rgb),.88) 7%,rgba(var(--hb-rgb),.45) 18%,rgba(var(--hb-rgb),0) 36%)}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* tema de cores (todas as larguras) */
+body.cap{--hb:#351913;--hb-rgb:53,25,19;--g:#D4A847;--cream:#F6EFDD;--c-wine:#6E1F2F;--c-olive:#3E4A27;--acc:#6E1F2F;--h2c:#3E4A27;--lt:#FAF7F0}
+body.cap-b{--hb:#581420;--hb-rgb:88,20,32;--c-wine:#55672F;--c-olive:#33401F;--acc:#6E1F2F;--h2c:#33401F;--lt:#EEF1DF}
+body.cap.cap-b .pains li{background:#6E1F2F}
+body.cap.cap-b .pains li:nth-child(even){background:#4A5A2C}
+body.cap section.t-light{background:var(--lt);color:var(--ink)}
+body.cap section.t-wine{background:var(--c-wine);color:var(--cream)}
+body.cap section.t-olive{background:var(--c-olive);color:var(--cream)}
+body.cap .t-light h2{color:var(--h2c)}
+body.cap .t-light .hl,body.cap .t-light .sched .h,body.cap .card h3{color:var(--acc)}
+body.cap .t-wine h2,body.cap .t-olive h2{color:#fff}
+body.cap .t-wine .hl,body.cap .t-olive .hl{color:#E6C46A}
+body.cap .t-wine .kicker,body.cap .t-olive .kicker{color:#E6C46A}
+body.cap .t-wine .aviso,body.cap .t-olive .aviso,body.cap .t-wine figcaption,body.cap .t-olive figcaption,body.cap .t-olive .under,body.cap .t-olive .micro{color:#E3DCC6}
+body.cap .t-olive .ph,body.cap .t-wine .ph{border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.07);color:var(--cream)}
+body.cap .card,body.cap .box,body.cap .calc,body.cap .offer,body.cap .price{color:var(--ink)}
+body.cap .offer h2{color:var(--h2c)}
+body.cap .offer h3,body.cap .price .v{color:var(--acc)}
+body.cap .pains li{background:var(--c-wine);color:#FBF6E9;border:0}
+body.cap .pains li:nth-child(even){background:var(--c-olive)}
+body.cap .btn{background:var(--g);color:#241a05;border:0;border-radius:14px;box-shadow:0 12px 24px -12px rgba(0,0,0,.5)}
+body.cap .btn:hover{background:#DDB554}
+body.cap .btn:focus-visible,body.cap a:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--c-wine)}
+body.cap .t-light a:focus-visible{outline-color:var(--c-wine);box-shadow:none}
+.cap-hero{--ty:-.08;--ts:.84;--ph:1.22;background:var(--hb);color:var(--cream)}
+body.cap-b .cap-hero{--ty:.03;--ts:.68;--ph:1.12}
+.cap-hero .kicker{color:#E9D9AC}
+.cap-hero h1{color:#FBF6E9}
+.cap-hero .open{color:var(--g)}
+.cap-hero .sub{color:#F3EBD7}
+.cap-hero .date{color:#fff}
+.cap-hero .under,.cap-hero .micro{color:#D9CDB5}
+.cap-hero .rec{color:#E9DFC8;background:none;border-left-color:var(--g)}
+.cap-hero .price{border-color:transparent}
+.cap-hero .pic{background:var(--hb)}
+body.cap-b .cap-hero .pic img{object-position:50% 14%}
+
+@media(max-width:1023px){
+/* hero */
+.cap-hero{--iw:min(100vw,560px);display:block;min-height:0;padding:0 0 34px;overflow:hidden;position:relative}
+.cap-hero .wrap.grid{display:block;padding:0 20px}
+.cap-hero .pic{position:absolute;z-index:0;top:0;left:0;right:0;width:100%;max-width:none;height:calc(var(--iw)*var(--ph));margin:0;aspect-ratio:auto;border-radius:0;box-shadow:none;background:transparent;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 56%,transparent 97%);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 56%,transparent 97%)}
+.cap-hero .pic img{position:absolute;left:50%;top:calc(var(--iw)*var(--ty));width:var(--iw);height:auto;max-width:none;transform:translateX(-50%);object-fit:cover}
+.cap-hero .hero-txt{position:relative;z-index:2;display:flex;flex-direction:column;padding-top:calc(var(--iw)*var(--ts))}
+.cap-hero .hero-txt>*{position:relative}
+.cap-hero .kicker{position:absolute;top:16px;left:0;right:0;order:0;font-size:11px;line-height:1.4;letter-spacing:.07em;color:#E9D9AC;white-space:normal}
+.cap-hero h1{order:1;color:#FBF6E9;font-size:clamp(30px,8.9vw,54px);text-wrap:balance;line-height:1.04;letter-spacing:-.02em;margin:0 0 12px}
+.cap-hero .open{order:2;color:var(--g);font-size:clamp(18px,5.1vw,25px);line-height:1.3;margin:0 0 12px}
+.cap-hero .sub{order:3;color:#F3EBD7;font-size:16.5px;line-height:1.5;margin:0 0 8px}
+.cap-hero .date{order:4;color:#fff;font-size:15px;margin:0 0 16px}
+.cap-hero .btn{order:5}
+.cap-hero .under{order:6;color:#D9CDB5;margin-top:10px}
+.cap-hero .rec{order:7;color:#E9DFC8;background:none;border:0;border-left:3px solid var(--g);border-radius:0;padding:2px 0 2px 14px;margin-top:22px}
+.cap-hero .price{order:8;display:block;width:100%;background:var(--card);border:0;border-radius:18px;margin:22px 0 0;box-shadow:0 14px 30px -14px rgba(0,0,0,.6)}
+.cap-hero .micro{order:9;color:#D9CDB5;margin-top:14px}
+.cap-hero .wrap.grid{max-width:680px;margin:0 auto}
+}
+@media(min-width:561px) and (max-width:1023px){
+.cap-hero .pic{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 56%,transparent 97%),linear-gradient(90deg,transparent 0,#000 30%,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 56%,transparent 97%),linear-gradient(90deg,transparent 0,#000 30%,#000 70%,transparent 100%);mask-composite:intersect}
+}
+.bar{display:none}
+@media(max-width:767px){
+body.cap section{padding:64px 0}
+body.cap section.cap-hero{padding:0 0 34px}
+body.cap h2{font-size:clamp(31px,9vw,42px);line-height:1.06;letter-spacing:-.02em;margin-bottom:26px}
+body.cap p{font-size:17.5px}
+body.cap .btn{display:block;width:100%;min-width:0;padding:19px 20px}
+/* dores */
+body.cap .pains{gap:16px;margin-bottom:30px}
+body.cap .pains li{position:relative;background:var(--c-wine);color:#FBF6E9;border:0;border-radius:20px;padding:22px 22px 24px;font-size:21px;line-height:1.35;box-shadow:0 18px 30px -18px rgba(82,21,35,.75)}
+body.cap .pains li:nth-child(even){background:var(--c-olive);box-shadow:0 18px 30px -18px rgba(62,74,39,.75)}
+body.cap .pains li::before{content:"\201C";display:block;font-style:normal;font-weight:600;font-size:58px;line-height:.7;height:26px;color:var(--g)}
+body.cap .close-line{font-size:19px}
+/* caixas e cartoes */
+body.cap .split .box{border:0;box-shadow:0 14px 28px -18px rgba(0,0,0,.4)}
+body.cap .split .box.good{border:0;box-shadow:inset 6px 0 0 var(--c-olive),0 14px 28px -18px rgba(0,0,0,.4)}
+body.cap .calc{border:0;box-shadow:0 18px 34px -20px rgba(62,74,39,.55);max-width:none}
+body.cap .offer{border:0;box-shadow:0 22px 40px -20px rgba(0,0,0,.6)}
+body.cap .seal{border:0}
+body.cap .faq summary{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+body.cap .faq summary::after{float:none;flex:none}
+body.cap .faq details{border:0;background:#fff;box-shadow:0 10px 22px -16px rgba(62,74,39,.5)}
+/* o que voce leva */
+body.cap .cards.two{counter-reset:n;gap:18px}
+body.cap .card{counter-increment:n;position:relative;border:0;border-radius:20px;padding:20px 20px 22px 92px;box-shadow:0 16px 30px -18px rgba(62,74,39,.55);background:#fff}
+body.cap .card::before{content:counter(n,decimal-leading-zero);position:absolute;left:18px;top:14px;font-family:'Montserrat',sans-serif;font-weight:900;font-size:50px;line-height:1;letter-spacing:-.04em;color:var(--acc)}
+body.cap .card:nth-child(2)::before{color:var(--c-olive)}
+body.cap .card:nth-child(3)::before{color:var(--gold-d)}
+body.cap .card:nth-child(4)::before{color:var(--acc)}
+body.cap .card h3{font-size:20px}
+/* programacao */
+body.cap .sched{gap:0;margin-top:28px}
+body.cap .sched li{position:relative;grid-template-columns:92px 1fr;column-gap:32px;background:none;border:0;border-radius:0;padding:0 0 26px;align-items:start}
+body.cap .sched li::before{content:"";position:absolute;left:105px;top:8px;bottom:-8px;width:3px;background:var(--gold)}
+body.cap .sched li:last-child::before{display:none}
+body.cap .sched li::after{content:"";position:absolute;left:100px;top:8px;width:13px;height:13px;border-radius:3px;background:var(--acc)}
+body.cap .sched .h{font-size:30px;line-height:1;letter-spacing:-.03em;color:var(--acc)}
+body.cap .sched li>span:last-child{font-size:17.5px;line-height:1.45;padding-top:2px}
+/* bio */
+body.cap .bio .pic{max-width:none;border-radius:20px}
+/* barra fixa */
+body.cap .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;align-items:center;gap:14px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#2a110b;box-shadow:0 -10px 26px rgba(0,0,0,.3);transform:translateY(110%);visibility:hidden;transition:transform .32s ease,visibility 0s .32s}
+body.cap.show-bar .bar{transform:none;visibility:visible;transition-delay:0s}
+body.cap .bar .p{line-height:1.05;color:#fff}
+body.cap .bar .p small{display:block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-l)}
+body.cap .bar .p b{font-family:'Montserrat',sans-serif;font-weight:900;font-size:25px}
+body.cap .bar .btn{flex:1;padding:15px 10px;font-size:15px;box-shadow:none}
+body.cap.show-bar .wa{bottom:calc(88px + env(safe-area-inset-bottom))}
+body.cap.show-bar .toast{bottom:calc(100px + env(safe-area-inset-bottom))}
+body.cap footer{padding-bottom:110px}
+/* animacoes leves */
+@media(prefers-reduced-motion:no-preference){
+.cap-hero .hero-txt>*{animation:up .7s cubic-bezier(.2,.7,.2,1) both}
+.cap-hero h1{animation-delay:.05s}.cap-hero .open{animation-delay:.15s}.cap-hero .sub{animation-delay:.25s}.cap-hero .date{animation-delay:.3s}.cap-hero .btn{animation-delay:.38s}
+.js body.cap .rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*80ms)}
+.js body.cap .rv.in{opacity:1;transform:none}
+}
+}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
 </head>
-<body>
+<body class="cap cap-b">
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W4N7VFD9" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <main>
@@ -151,17 +271,17 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
     <div class="price"><div class="l">Ingresso</div><div class="v">R$19,97<span class="t">Lote zero</span></div><div class="s">Se houver outro lote, o preço aumenta.</div></div>
     <p class="micro">Ao vivo com a Nathália Andrade, psicóloga.</p>
   </div>
-  <div class="pic"><img src="/cp-le02/img/nathalia-sorriso-800.webp" srcset="/cp-le02/img/nathalia-sorriso-480.webp 480w, /cp-le02/img/nathalia-sorriso-800.webp 800w" sizes="(min-width:800px) 480px, 360px" width="800" height="1200" alt="Nathália Andrade, psicóloga" decoding="async" loading="lazy"></div>
+  <div class="pic"><img src="/cp-le02/img/nathalia-b-hero-800.webp" srcset="/cp-le02/img/nathalia-b-hero-480.webp 480w, /cp-le02/img/nathalia-b-hero-800.webp 800w" sizes="(min-width:800px) 480px, 360px" width="800" height="1200" alt="Nathália Andrade, psicóloga" decoding="async" fetchpriority="high"></div>
 </div></section>
 
-<section class="alt"><div class="wrap narrow">
+<section class="alt t-light"><div class="wrap narrow">
   <h2>Você já pensou alguma dessas frases?</h2>
   <ul class="pains"><li>Eu trabalho muito e não tenho tempo para criar conteúdo.</li><li>Sou boa no que faço, mas quem eu preciso não chega.</li><li>Quando uso IA, o texto sai com a cara de todo mundo.</li><li>Tenho receio de usar IA e ferir a ética da minha profissão.</li><li>Eu não sei o que postar, não sei como falar, e tenho vergonha de aparecer.</li><li>Eu quero atender pacientes ou clientes que possam pagar o valor cheio da minha sessão.</li></ul>
   <p class="close-line">Se você se viu em alguma delas, essa tarde foi pensada para você.</p>
   <a class="btn" href="#oferta" data-buy="dores">Quero garantir o meu ingresso</a>
 </div></section>
 
-<section><div class="wrap">
+<section class="t-olive"><div class="wrap">
   <h2 style="text-align:center">O que as alunas dizem depois de aplicar o que aprenderam.</h2>
   <div class="videos">
     <figure style="margin:0"><div class="ph video">Espaço reservado: vídeo de aluna 1 (vertical, sem som automático)</div><figcaption>Legenda do vídeo 1</figcaption></figure>
@@ -175,7 +295,7 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
   <p class="aviso">Resultados variam de pessoa para pessoa e não são garantidos.</p>
 </div></section>
 
-<section class="alt"><div class="wrap narrow">
+<section class="alt t-light"><div class="wrap narrow">
   <h2>Ser boa no atendimento é o começo. Ser encontrada por quem pode pagar é o próximo passo.</h2>
   
       <p>Você pode ser muito boa no que faz e ainda assim não ser encontrada. A IA ajuda você a ser encontrada, e deixa você livre para focar em atender os seus pacientes e clientes.</p>
@@ -183,12 +303,12 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
       <p>A ética vem junto: sem promessa de resultado e sem expor paciente ou cliente.</p>
 </div></section>
 
-<section><div class="wrap narrow">
+<section class="t-wine"><div class="wrap narrow">
   <h2>Dezembro é o mês de decidir janeiro</h2>
   <p>Seu janeiro pode começar organizado. Comece 2027 já captando pacientes e clientes. Dezembro ainda dá tempo de decidir como o ano começa, e quem aprende antes do fim do ano chega em janeiro sabendo o que postar.</p>
 </div></section>
 
-<section class="alt"><div class="wrap">
+<section class="alt t-light"><div class="wrap">
   <h2>O que você leva em uma tarde</h2>
   <div class="cards two">
     <div class="card"><h3>A IA ao vivo</h3><p>Veja o mesmo pedido, sem contexto e com contexto, e entenda por que um texto serve para qualquer psicóloga e o outro só você escreveria.</p></div>
@@ -198,12 +318,12 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
   </div>
 </div></section>
 
-<section><div class="wrap narrow">
+<section class="t-olive"><div class="wrap narrow">
   <h2>Não pode ao vivo?</h2>
   <p>Se o horário não funciona para você, adicione o Kit conteúdo sem cara de IA na hora da compra: o seu perfil pronto para a IA escrever como você, pedidos prontos para criar conteúdo em minutos e o acesso vitalício à gravação da imersão, por R$97,97 (de R$247,97). O ingresso sozinho dá acesso à aula ao vivo, sem a gravação.</p>
 </div></section>
 
-<section class="alt"><div class="wrap narrow">
+<section class="alt t-light"><div class="wrap narrow">
   <h2>Quantos pacientes ou clientes você precisa?</h2>
   <div class="calc">
     <div><label for="c-meta">Quanto quer fechar por mês (R$)</label><input id="c-meta" type="number" inputmode="decimal" min="0" value="6000"></div>
@@ -215,19 +335,19 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
   <div style="margin-top:24px"><a class="btn" href="#oferta" data-buy="calculadora">Quero garantir o meu ingresso</a></div>
 </div></section>
 
-<section><div class="wrap narrow">
+<section class="t-wine"><div class="wrap narrow">
   <h2>Eu não vou te ensinar a ter agenda cheia. Eu não desejo isso para você.</h2>
   <p>Desejo que você atenda quem você quer atender, no seu ritmo, pelo valor que sustenta o seu trabalho. Isso começa em ser encontrada por quem pode pagar o valor da sua sessão, com um conteúdo que tem a sua cara.</p>
   <p>É possível cobrar R$300 por sessão. É possível chegar a 5, 10, 15 mil por mês com atendimentos particulares. Essas são possibilidades que existem na nossa profissão, e a imersão não promete esse número para ninguém. O que ela entrega é um caminho e um plano.</p>
 </div></section>
 
-<section class="alt"><div class="wrap narrow">
+<section class="alt t-light"><div class="wrap narrow">
   <h2>Para quem é</h2>
   <p>É para você que atende e quer cobrar melhor, e também para quem está começando e quer entender o caminho antes de seguir sozinha. Vale para psicólogas e terapeutas, de qualquer abordagem, que já postam ou ainda não.</p>
   <p>Não é para quem busca fórmula mágica nem promessa de número, e nem para quem não pretende aplicar o que aprender.</p>
 </div></section>
 
-<section><div class="wrap">
+<section class="t-olive"><div class="wrap">
   <div class="bio">
     <div class="pic"><img src="/cp-le02/img/nathalia-bio-800.webp" srcset="/cp-le02/img/nathalia-bio-480.webp 480w, /cp-le02/img/nathalia-bio-800.webp 800w" sizes="(min-width:800px) 480px, 360px" width="800" height="1200" alt="Nathália Andrade, psicóloga" decoding="async" loading="lazy"></div>
     <div>
@@ -245,7 +365,7 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
   </div>
 </div></section>
 
-<section class="alt"><div class="wrap narrow">
+<section class="alt t-light"><div class="wrap narrow">
   <h2>Programação</h2>
   <p><strong>Domingo, 13/12, das 14h às 17h, ao vivo.</strong></p>
   <ul class="sched">
@@ -259,7 +379,7 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
   </ul>
 </div></section>
 
-<section id="oferta"><div class="wrap narrow">
+<section id="oferta" class="t-wine"><div class="wrap narrow">
   <div class="offer">
     <h2 style="margin-bottom:6px">Ingresso: R$19,97 no lote zero.</h2>
     <p>Se houver outro lote, o preço aumenta.</p>
@@ -272,7 +392,7 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
   </div>
 </div></section>
 
-<section class="alt"><div class="wrap narrow faq">
+<section class="alt t-light"><div class="wrap narrow faq">
   <h2>Perguntas frequentes</h2>
   <details><summary>A IA não deixa o meu conteúdo genérico?</summary><p>Deixa, quando ela não conhece você. Na imersão, eu mostro a diferença ao vivo e como a IA passa a conhecer o seu público e o seu jeito de falar, dentro da ética da sua profissão.</p></details>
   <details><summary>Preciso já atender para participar?</summary><p>Não precisa. O conteúdo foi pensado para quem já atende e quer cobrar melhor, e quem está começando aproveita o caminho. Se você ainda está na graduação, a imersão fala de preparo e de como a profissão se mostra, e não de oferecer atendimento antes da hora.</p></details>
@@ -284,7 +404,7 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
   <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia, pela Hotmart.</p></details>
 </div></section>
 
-<section class="final"><div class="wrap narrow">
+<section class="final t-olive"><div class="wrap narrow">
   <h2>Domingo, 13/12, <span class="hl">das 14h às 17h.</span></h2>
   <p>Foque em atender. Uma tarde para a IA ajudar você a ser encontrada por pacientes e clientes que pagam o valor da sua sessão.</p>
   <a class="btn" href="#oferta" data-buy="fechamento">Quero garantir o meu ingresso</a>
@@ -292,6 +412,7 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
   <div class="price"><div class="l">Ingresso</div><div class="v">R$19,97<span class="t">Lote zero</span></div><div class="s">Se houver outro lote, o preço aumenta.</div></div>
 </div></section>
 </main>
+<div class="bar" id="bar" aria-hidden="true"><div class="p"><small>Ingresso</small><b>R$19,97</b></div><a class="btn" href="#oferta" data-buy="barra" data-bar tabindex="-1">Quero garantir o meu ingresso</a></div>
 <footer><div class="wrap">Nathália Andrade · Psicóloga · CRP 2331-4 · © 2026</div></footer>
 <a id="wa" class="wa" href="https://wa.me/556192682436?text=Estou%20com%20uma%20d%C3%BAvida%20sobre%20a%20imers%C3%A3o" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.19 1.6 6.02L4 28l7.1-1.86a12 12 0 0 0 4.94 1.06h.01C22.68 27.2 28 21.8 28 15.16 28 8.5 22.68 3 16.04 3Zm0 21.9h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.78.99 1.01-3.68-.24-.38a9.86 9.86 0 0 1-1.52-5.2c0-5.45 4.44-9.88 9.9-9.88 5.46 0 9.9 4.43 9.9 9.88 0 5.46-4.44 9.86-9.86 9.86Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg></a><div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script>
@@ -326,7 +447,27 @@ footer{padding:28px 0 90px;font-size:14px;color:var(--muted);text-align:center;b
   if('IntersectionObserver' in window&&wa){
     var vis=new Set();
     var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting)vis.add(en.target);else vis.delete(en.target);});wa.classList.toggle('hide',vis.size>0);},{threshold:0.01});
-    document.querySelectorAll('[data-buy]').forEach(function(b){io.observe(b);});
+    document.querySelectorAll('[data-buy]:not([data-bar])').forEach(function(b){io.observe(b);});
+  }
+
+  // Barra fixa de compra (celular): aparece depois do botão do topo, some na oferta e no fechamento
+  var bar=document.getElementById('bar'),hb=document.querySelector('[data-buy="hero"]');
+  if(bar&&hb&&'IntersectionObserver' in window){
+    var passed=false,ends=new Set();
+    var upd=function(){var on=passed&&ends.size===0;document.body.classList.toggle('show-bar',on);bar.setAttribute('aria-hidden',on?'false':'true');var b=bar.querySelector('a');if(b)b.tabIndex=on?0:-1;};
+    new IntersectionObserver(function(es){es.forEach(function(en){passed=!en.isIntersecting&&en.boundingClientRect.top<0;});upd();}).observe(hb);
+    var eio=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting)ends.add(en.target);else ends.delete(en.target);});upd();},{threshold:0.15});
+    document.querySelectorAll('#oferta,.final').forEach(function(x){eio.observe(x);});
+  }
+  // Entrada suave dos blocos na rolagem (só CSS + IntersectionObserver; desligada com prefers-reduced-motion)
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window&&!reduce){
+    document.documentElement.classList.add('js');
+    var rio=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');rio.unobserve(en.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:0.08});
+    document.querySelectorAll('main section:not(.cap-hero) h2,.pains li,.sched li,.cards .card,.split .box,.faq details,.offer,.calc,.bio .pic,.videos figure,.prints .ph,.close-line').forEach(function(el){
+      el.style.setProperty('--i',Array.prototype.indexOf.call(el.parentNode.children,el)%4);
+      el.classList.add('rv');rio.observe(el);
+    });
   }
   // Calculadora
   var m=document.getElementById('c-meta'),s=document.getElementById('c-sessao'),f=document.getElementById('c-freq'),o=document.getElementById('c-out');
