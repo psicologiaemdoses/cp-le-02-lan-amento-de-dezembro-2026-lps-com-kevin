@@ -160,7 +160,9 @@ body.cap .wa{background:var(--c-olive)}
 body.cap .calc .out b,body.cap .split .tag{color:var(--acc)}
 body.cap .t-light .kicker{color:var(--acc)}
 .cap-hero{--ty:-.08;--ts:.84;--ph:1.22;background:var(--hb);color:var(--cream)}
-body.cap-b .cap-hero{--ty:.03;--ts:.68;--ph:1.12}
+body.cap-b .cap-hero{--ty:.03;--ts:.68;--ph:1.12;background:linear-gradient(180deg,#414C29 0%,#414C29 42%,#6E1F2F 80%)}
+body.cap-b .cap-hero .pic{background:transparent}
+@media(min-width:1024px){body.cap-b .cap-hero .pic::after{display:none}body.cap-b .cap-hero .pic{-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.55) 12%,#000 34%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.55) 12%,#000 34%)}}
 .cap-hero .kicker{color:#E9D9AC}
 .cap-hero h1{color:#FBF6E9}
 .cap-hero .open{color:var(--g)}
@@ -195,6 +197,7 @@ body.cap-b .cap-hero .pic img{object-position:50% 14%}
 @media(min-width:561px) and (max-width:1023px){
 .cap-hero .pic{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 56%,transparent 97%),linear-gradient(90deg,transparent 0,#000 30%,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 56%,transparent 97%),linear-gradient(90deg,transparent 0,#000 30%,#000 70%,transparent 100%);mask-composite:intersect}
 }
+@media(max-width:1023px){body.cap-b .cap-hero{background:linear-gradient(180deg,#414C29 0,#414C29 calc(var(--iw)*.95),#6E1F2F calc(var(--iw)*1.45))}}
 .bar{display:none}
 @media(max-width:767px){
 body.cap section{padding:64px 0}
