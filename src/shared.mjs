@@ -8,7 +8,7 @@ html{overflow-x:clip;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 img,svg{max-width:100%}
 h1,h2,h3{font-family:'Montserrat',system-ui,sans-serif;font-weight:900;line-height:1.12;margin:0;color:var(--olive-d);letter-spacing:-.01em}
-em.hl,.hl{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;color:var(--wine);letter-spacing:0}
+em.hl,.hl{font-style:normal;font-weight:700;color:var(--wine);letter-spacing:0}
 .wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
 .narrow{max-width:760px}
 section{padding:56px 0}
@@ -31,7 +31,7 @@ p{margin:0 0 14px}
 .hero{padding:44px 0 56px}
 .hero .grid{display:grid;gap:30px}
 @media(min-width:900px){.hero .grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}}
-.hero .open{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;color:var(--wine);font-size:clamp(21px,4.6vw,28px);line-height:1.3;margin:14px 0 16px}
+.hero .open{font-style:normal;font-weight:600;color:var(--wine);font-size:clamp(21px,4.6vw,28px);line-height:1.3;margin:14px 0 16px}
 .hero h1{font-size:clamp(34px,8.4vw,58px);margin-bottom:16px}
 .hero .sub{font-size:clamp(18px,3.6vw,21px);color:var(--ink);margin-bottom:12px}
 .hero .date{font-weight:700;color:var(--olive-d);margin-bottom:22px}
@@ -44,7 +44,7 @@ p{margin:0 0 14px}
 .ph.video{aspect-ratio:9/16;min-height:0;width:100%;max-width:300px;margin:0 auto}
 .ph.print{aspect-ratio:3/4;min-height:0}
 .pains{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:12px}
-.pains li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--wine);border-radius:10px;padding:16px 18px;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:19px;line-height:1.4;color:var(--ink)}
+.pains li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--wine);border-radius:10px;padding:16px 18px;font-style:normal;font-weight:600;font-size:19px;line-height:1.4;color:var(--ink)}
 .close-line{font-weight:600;color:var(--olive-d);margin-bottom:22px}
 .videos{display:grid;gap:22px;margin-bottom:28px}
 .videos figcaption{font-size:14px;color:var(--muted);text-align:center;margin-top:8px}
@@ -57,7 +57,7 @@ p{margin:0 0 14px}
 .split .box.good{border:2px solid var(--olive)}
 .split .tag{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--wine);margin-bottom:8px}
 .split .good .tag{color:var(--olive)}
-.split .req{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:18px;margin-bottom:10px}
+.split .req{font-style:normal;font-weight:600;font-size:18px;margin-bottom:10px}
 .split .res{font-size:15.5px;color:var(--muted);margin:0}
 .cards{display:grid;gap:14px}
 @media(min-width:700px){.cards.two{grid-template-columns:1fr 1fr}}
@@ -262,7 +262,7 @@ export function head({ title, description }) {
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${CONFIG.GTM_ID}');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@800;900&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
 <style>${CSS}</style>
 </head>
 <body>
