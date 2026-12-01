@@ -5,12 +5,14 @@ import { fileURLToPath } from 'node:url';
 import { buildCapture } from './capture.mjs';
 import { buildCaptureC } from './capture-c.mjs';
 import { buildObrigado } from './obrigado.mjs';
+import { readFileSync } from 'node:fs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const pages = {
   'inscricao-a': buildCapture('a'),
   'inscricao-b': buildCapture('b'),
   'inscricao-c': buildCaptureC(),
+  'inscricao-d': readFileSync(join(root, 'src', 'pages', 'inscricao-d.html'), 'utf8'),
   'boas-vindas-a-vdobg': buildObrigado(),
 };
 

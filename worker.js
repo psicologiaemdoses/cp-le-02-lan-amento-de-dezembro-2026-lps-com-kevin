@@ -4,7 +4,7 @@
 const REPO = 'psicologiaemdoses/cp-le-02-lan-amento-de-dezembro-2026-lps-com-kevin';
 const RAW = 'https://raw.githubusercontent.com/' + REPO + '/main/';
 const CDN = 'https://cdn.jsdelivr.net/gh/' + REPO + '@main/';
-const SLUGS = ["inscricao-a","inscricao-b","inscricao-c","boas-vindas-a-vdobg"];
+const SLUGS = ["inscricao-a","inscricao-b","inscricao-c","inscricao-d","boas-vindas-a-vdobg"];
 const HEADERS = {
   'content-type': 'text/html; charset=utf-8',
   'x-robots-tag': 'noindex, nofollow',
