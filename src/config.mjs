@@ -2,7 +2,7 @@
 export const CONFIG = {
   // Link novo do checkout da Hotmart. Ainda não recebido.
   // Vazio: os botões mostram um aviso e não levam a lugar nenhum. NUNCA usar o checkout do workshop antigo.
-  CHECKOUT_URL: '',
+  CHECKOUT_URL: 'https://pay.hotmart.com/Y108097135Q?off=10gmpa0w&checkoutMode=10',
 
   // Nome do lote (na call a Nathália pediu "lote zero"). Troque aqui quando virar.
   LOTE: 'Lote zero',
