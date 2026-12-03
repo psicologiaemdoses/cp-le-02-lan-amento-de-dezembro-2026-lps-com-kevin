@@ -77,9 +77,9 @@ export function buildObrigado() {
     <a class="step survey" href="${CONFIG.PESQUISA_URL}" target="_blank" rel="noopener" data-cta="pesquisa">
       <span class="ico">2</span>
       <span class="lab">Passo 2</span>
-      <h2>Responda a pesquisa (2 minutos)</h2>
-      <p>Conta para mim onde você está hoje no seu atendimento, quem você quer atender e o que mais trava você na hora de criar conteúdo. As respostas ajudam a montar a aula em cima do que você precisa.</p>
-      <span class="go">Responder a pesquisa ${arrow}</span>
+      <h2>Preencha o formulário (1 minuto)</h2>
+      <p>Deixe seu nome, seu telefone com DDD e seu @ do Instagram. Assim eu consigo te reconhecer na imersão e falar com você quando precisar.</p>
+      <span class="go">Preencher o formulário ${arrow}</span>
     </a>
   </div>
 </div></section>
