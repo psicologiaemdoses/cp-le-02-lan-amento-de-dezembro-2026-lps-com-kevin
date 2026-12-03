@@ -13,6 +13,7 @@ const pages = {
   'inscricao-b': buildCapture('b'),
   'inscricao-c': buildCaptureC(),
   'inscricao-d': readFileSync(join(root, 'src', 'pages', 'inscricao-d.html'), 'utf8'),
+  'inscricao-e': readFileSync(join(root, 'src', 'pages', 'inscricao-e.html'), 'utf8'),
   'boas-vindas-a-vdobg': buildObrigado(),
 };
 
