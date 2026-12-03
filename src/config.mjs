@@ -15,7 +15,7 @@ export const CONFIG = {
   // Página de obrigado
   GRUPO_WHATSAPP_URL: 'https://chat.whatsapp.com/Crb1DHrN5QcB2aaBKt0JMy?s=cl&p=i&iam=2',
   PESQUISA_URL:
-    'https://docs.google.com/forms/d/e/1FAIpQLScsqKqPY5RREPwjQHAH99j7NiDui7ormWqRnU-DrxXpBlWuZg/viewform',
+    'https://docs.google.com/forms/d/17fd_0mjwWGGuxKZtS4kFGO07qNyeQ0vL4IUTtXmTHGU/viewform',
   EMAIL_DUVIDAS: 'contato@psicologiaemdoses.com.br',
 
   PRODUTO: 'imersao-atraia-pacientes-com-ia',
