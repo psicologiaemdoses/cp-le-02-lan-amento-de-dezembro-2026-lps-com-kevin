@@ -6,6 +6,14 @@ import { buildCapture } from './capture.mjs';
 import { buildCaptureC } from './capture-c.mjs';
 import { buildObrigado } from './obrigado.mjs';
 import { readFileSync } from 'node:fs';
+const FAV = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'favicons.json'), 'utf8'));
+function withFavicon(slug, html) {
+  const f = FAV[slug];
+  if (!f || html.includes('rel="icon"')) return html;
+  const svg = 'data:image/svg+xml,' + encodeURIComponent(f.svg);
+  const tag = `<link rel="icon" type="image/svg+xml" href="${svg}">\n<link rel="icon" type="image/png" sizes="96x96" href="data:image/png;base64,${f.png}">\n<link rel="apple-touch-icon" href="data:image/png;base64,${f.png}">\n`;
+  return html.replace('<title>', tag + '<title>');
+}
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const pages = {
@@ -19,7 +27,7 @@ const pages = {
 
 for (const [slug, html] of Object.entries(pages)) {
   mkdirSync(join(root, slug), { recursive: true });
-  writeFileSync(join(root, slug, 'index.html'), html);
+  writeFileSync(join(root, slug, 'index.html'), withFavicon(slug, html));
 }
 
 const worker = `// Gerado por src/build.mjs. Não edite à mão.
