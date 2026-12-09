@@ -10,7 +10,7 @@ export const CTA = 'Quero garantir o meu ingresso';
 
 export const buy = (id) => `<a class="btn" href="#oferta" data-buy="${id}">${CTA}</a>`;
 export const garantiaLinha = `<p class="under">Garantia de 7 dias · Pagamento seguro pela Hotmart</p>`;
-export const priceCard = `<div class="price"><div class="l">Ingresso</div><div class="v">R$19,97<span class="t">${LOTE}</span></div></div>`;
+export const priceCard = `<div class="price"><div class="l">Ingresso</div><div class="v">R$19,90<span class="t">${LOTE}</span></div></div>`;
 
 export const VARIANTS = {
   a: {
@@ -199,7 +199,7 @@ export function buildCapture(v) {
 
 <section id="oferta" class="t-wine"><div class="wrap narrow">
   <div class="offer">
-    <h2 style="margin-bottom:6px">Ingresso: R$19,97 no ${lotePart}.</h2>
+    <h2 style="margin-bottom:6px">Ingresso: R$19,90 no ${lotePart}.</h2>
     <h3>O que o ingresso inclui</h3>
     <p>A imersão ao vivo, os exercícios durante a aula, a sua primeira semana de conteúdo feita ao longo da tarde e o link de acesso enviado por e-mail depois da compra.</p>
     <h3>Não pode ao vivo?</h3>
@@ -221,10 +221,10 @@ export function buildCapture(v) {
   <p>${d.fechamento}</p>
   ${buy('fechamento')}
   <p class="under">Garantia de 7 dias · Pagamento seguro pela Hotmart</p>
-  <div class="price"><div class="l">Ingresso</div><div class="v">R$19,97<span class="t">${LOTE}</span></div></div>
+  <div class="price"><div class="l">Ingresso</div><div class="v">R$19,90<span class="t">${LOTE}</span></div></div>
 </div></section>
 </main>
-<div class="bar" id="bar" aria-hidden="true"><div class="p"><small>Ingresso</small><b>R$19,97</b></div><a class="btn" href="#oferta" data-buy="barra" data-bar tabindex="-1">${CTA}</a></div>
+<div class="bar" id="bar" aria-hidden="true"><div class="p"><small>Ingresso</small><b>R$19,90</b></div><a class="btn" href="#oferta" data-buy="barra" data-bar tabindex="-1">${CTA}</a></div>
 ${FOOTER}
 ${WA_BUTTON}
 ${captureScript()}

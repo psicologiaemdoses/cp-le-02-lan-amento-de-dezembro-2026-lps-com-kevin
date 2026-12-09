@@ -19,5 +19,5 @@ export const CONFIG = {
   EMAIL_DUVIDAS: 'contato@psicologiaemdoses.com.br',
 
   PRODUTO: 'imersao-atraia-pacientes-com-ia',
-  PRECO: 19.97,
+  PRECO: 19.90,
 };

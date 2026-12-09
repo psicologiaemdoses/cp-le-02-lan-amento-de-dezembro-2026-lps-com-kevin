@@ -8,7 +8,7 @@ const LOTE = CONFIG.LOTE;
 const lotePart = LOTE.toLowerCase();
 const CDN = 'https://cdn.jsdelivr.net/gh/psicologiaemdoses/cp-le-02-lan-amento-de-dezembro-2026-lps-com-kevin@main/vid/';
 
-const ANN = 'Imersão ao vivo ✦ Domingo, 13/12 ✦ Das 14h às 17h ✦ Ingresso R$19,97 ✦ Lote zero ✦ Garantia de 7 dias';
+const ANN = 'Imersão ao vivo ✦ Domingo, 13/12 ✦ Das 14h às 17h ✦ Ingresso R$19,90 ✦ Lote zero ✦ Garantia de 7 dias';
 const annGroup = (hidden) => `<div class="g"${hidden ? ' aria-hidden="true"' : ''}>${[0, 1, 2].map(() => `<span>${ANN} ✦ </span>`).join('')}</div>`;
 
 const bandGroup = () => `<div class="g">${Array.from({ length: 6 }, () => '<span>Atraia pacientes com IA <i>✦</i></span>').join('')}</div>`;
@@ -401,7 +401,7 @@ ${bands}
 
 <section id="oferta" class="t-wine net-bg"><div class="wrap narrow">
   <div class="offer">
-    <h2 style="margin-bottom:6px">Ingresso: R$19,97 no ${lotePart}.</h2>
+    <h2 style="margin-bottom:6px">Ingresso: R$19,90 no ${lotePart}.</h2>
     <h3>O que o ingresso inclui</h3>
     <p>A imersão ao vivo, os exercícios durante a aula, a sua primeira semana de conteúdo feita ao longo da tarde e o link de acesso enviado por e-mail depois da compra.</p>
     <h3>Não pode ao vivo?</h3>
@@ -423,10 +423,10 @@ ${bands}
   <p>${d.fechamento}</p>
   <a class="btn pulse" href="#oferta" data-buy="fechamento">${CTA}</a>
   <p class="under">Garantia de 7 dias · Pagamento seguro pela Hotmart</p>
-  <div class="price"><div class="l">Ingresso</div><div class="v">R$19,97<span class="t">${LOTE}</span></div></div>
+  <div class="price"><div class="l">Ingresso</div><div class="v">R$19,90<span class="t">${LOTE}</span></div></div>
 </div></section>
 </main>
-<div class="bar" id="bar" aria-hidden="true"><div class="p"><small>Ingresso</small><b>R$19,97</b></div><a class="btn" href="#oferta" data-buy="barra" data-bar tabindex="-1">${CTA}</a></div>
+<div class="bar" id="bar" aria-hidden="true"><div class="p"><small>Ingresso</small><b>R$19,90</b></div><a class="btn" href="#oferta" data-buy="barra" data-bar tabindex="-1">${CTA}</a></div>
 ${FOOTER}
 ${WA_BUTTON}
 ${captureScript()}
