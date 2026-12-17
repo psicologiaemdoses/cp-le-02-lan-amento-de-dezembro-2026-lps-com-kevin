@@ -30,7 +30,7 @@ h2{font-size:clamp(34px,8vw,54px);line-height:1.04}
 @keyframes nd{50%{opacity:.2}}.nd{animation:nd 2.4s ease-in-out infinite}
 @keyframes rise{from{opacity:0;transform:translateY(20px)}}.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
 @keyframes tr{to{stroke-dashoffset:-40}}.tr{stroke-dasharray:6 14;animation:tr 2.2s linear infinite}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.rv.on{opacity:1;transform:none}
+.rv{opacity:1}
 
 /* faixa */
 .bar{background:var(--dark);color:#fff;overflow:hidden;white-space:nowrap;font-size:14px;font-weight:600;height:40px;display:flex;align-items:center}
@@ -38,9 +38,10 @@ h2{font-size:clamp(34px,8vw,54px);line-height:1.04}
 .bar i{font-style:normal;color:var(--neon)}
 
 /* cabeçalho */
-header{max-width:1200px;margin:0 auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top{background:var(--dark);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+header{max-width:1200px;margin:0 auto;padding:10px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .brand{font-size:24px;line-height:1;text-decoration:none}
-.hb{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+.hb{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.7);color:#fff;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
 
 .cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 30px;border-radius:999px;background:var(--green);color:#fff;font-weight:700;font-size:18px;text-decoration:none;box-shadow:0 14px 30px -12px rgba(13,122,71,.7);transition:transform .2s,filter .2s;width:100%}
 .cta:hover{filter:brightness(.92);transform:translateY(-2px)}
@@ -60,22 +61,23 @@ a:focus-visible{outline:3px solid var(--neon);outline-offset:3px}
 
 /* hero */
 .hero-wrap{position:relative;overflow:hidden;background:var(--dark);color:#fff;isolation:isolate}
-.hbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% 12%;z-index:-2;filter:saturate(.9)}
-.hero-wrap:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,26,18,.55) 0,rgba(10,26,18,.78) 30%,rgba(10,26,18,.9) 55%,rgba(10,26,18,.95) 100%)}
-.net{position:absolute;right:-140px;top:-40px;width:520px;height:520px;pointer-events:none;z-index:-1}
-.hero{position:relative;padding-top:36svh;padding-bottom:56px}
+.hbg{position:absolute;top:0;right:-22%;width:92%;height:72%;object-fit:cover;object-position:30% 8%;z-index:-2;filter:saturate(.9);opacity:.6}
+.hero-wrap:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--dark) 8%,rgba(10,26,18,.86) 45%,rgba(10,26,18,.35) 100%),linear-gradient(180deg,rgba(10,26,18,0) 30%,var(--dark) 72%)}
+.net{position:absolute;right:-160px;top:-60px;width:460px;height:460px;pointer-events:none;z-index:-1;opacity:.7}
+.hero{position:relative;padding-top:30px;padding-bottom:48px}
 .copy{display:flex;flex-direction:column;gap:18px;max-width:660px}
+.copy h1{text-shadow:0 2px 24px rgba(10,26,18,.6)}
 .pill{display:inline-flex;align-self:flex-start;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:rgba(63,224,143,.14);border:1px solid rgba(63,224,143,.35);color:var(--neon);font-weight:700;font-size:13.5px}
 .pill span{width:8px;height:8px;border-radius:50%;background:var(--neon)}
-h1{font-size:clamp(38px,10vw,70px);line-height:1.02}
+h1{font-size:clamp(40px,11vw,70px);line-height:1}
 h1 em{font-style:italic;color:var(--neon)}
 .sub{font-size:18px;line-height:1.55;color:#dfe8e2}
-.paths-t{font-weight:700;font-size:16px;margin-top:4px}
+.paths-t{font-weight:700;font-size:16px;margin-top:10px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}
 .paths{display:grid;gap:10px}
 .path{border-radius:18px;padding:14px 16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;align-items:start}
 .path p{font-size:15.5px;line-height:1.5;color:#dfe8e2}
 .path b{color:#fff}
-.micro{font-size:14px;color:var(--soft);text-align:center}
+.micro{font-size:14px;color:var(--soft);text-align:center;margin-top:-6px}
 .creds{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .creds li{font-size:13px;color:#dfe8e2;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 12px}
 .creds b{color:var(--neon)}
@@ -153,7 +155,10 @@ h1 em{font-style:italic;color:var(--neon)}
 .warn{margin-top:34px;padding:18px 20px;border-radius:20px;border:1px solid rgba(63,224,143,.35);font-size:15.5px;color:var(--soft)}
 .warn b{color:#fff}
 .end{margin-top:26px}
-footer{padding:26px 20px;text-align:center;font-size:14px;color:var(--muted)}
+footer{padding:26px 20px 110px;text-align:center;font-size:14px;color:var(--muted)}
+.fix{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(10,26,18,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid rgba(63,224,143,.25);transform:translateY(110%);transition:transform .35s ease}
+.fix.on{transform:none}
+.fix .cta{min-height:54px;font-size:17px}
 .mea{display:block;width:100%;height:20px}
 
 @media(min-width:860px){
@@ -163,7 +168,11 @@ footer{padding:26px 20px;text-align:center;font-size:14px;color:var(--muted)}
  .hb{padding:0 22px;font-size:15px}
  .net{right:-60px;top:-20px;width:640px;height:640px}
  .hero{padding-top:110px;padding-bottom:110px}
- .hbg{left:auto;right:0;width:62%;object-position:30% 20%}
+ .copy h1{text-shadow:none}
+ .paths-t{border-top:0;padding-top:0}
+ .hbg{left:auto;right:0;top:0;width:62%;height:100%;opacity:1;object-position:30% 20%}
+ .fix{display:none}
+ footer{padding-bottom:26px}
  .hero-wrap:before{background:linear-gradient(90deg,var(--dark) 38%,rgba(10,26,18,.82) 55%,rgba(10,26,18,.55) 100%)}
  .paths{grid-template-columns:1fr 1fr}
  .cta{width:auto;align-self:flex-start}
@@ -189,10 +198,10 @@ footer{padding:26px 20px;text-align:center;font-size:14px;color:var(--muted)}
 <div><span>Aplicações abertas para a sessão de direcionamento</span><i>●</i><span>7 anos no digital</span><i>●</i><span>Mais de 1.500 alunas</span><i>●</i><span>MBA na USP em negócios digitais e IA</span><i>●</i><span>Sessão individual e gratuita</span><i>●</i></div>
 </div></div>
 
-<header>
+<div class="top"><header>
  <a class="serif brand" href="#topo">Nathália Andrade</a>
  <a class="hb" href="https://form.respondi.app/nxHviTkK" data-form data-ev="cta_topo">Aplicar</a>
-</header>
+</header></div>
 
 <main id="topo">
 <section class="hero-wrap">
@@ -203,6 +212,9 @@ footer{padding:26px 20px;text-align:center;font-size:14px;color:var(--muted)}
    <div class="pill"><span class="nd"></span>Sessão de direcionamento · individual e gratuita</div>
    <h1 class="serif">Sua clínica pode chegar aos <em>primeiros R$&nbsp;10&nbsp;mil.</em> Descubra o que está no caminho.</h1>
    <p class="sub">Uma conversa por vídeo para psicólogas e terapeutas que querem usar as redes sociais para chegar em mais pessoas através do seu trabalho, captar pacientes e aumentar o faturamento.</p>
+   <a class="cta neon" href="https://form.respondi.app/nxHviTkK" data-form data-ev="cta_hero">Quero aplicar <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="#0a1a12" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+   <p class="micro">Leva cerca de 2 minutos. A nossa equipe lê cada aplicação.</p>
+   <ul class="creds"><li><b>7 anos</b> no digital</li><li><b>1.500+</b> alunas</li><li><b>MBA</b> na USP em negócios digitais e IA</li></ul>
    <p class="paths-t">Aplique se você:</p>
    <div class="paths">
     <div class="path"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#3fe08f"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#0a1a12" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><p><b>Fatura a partir de R$ 4 mil por mês</b> com atendimentos e quer chegar aos R$ 10 mil.</p></div>
@@ -210,9 +222,6 @@ footer{padding:26px 20px;text-align:center;font-size:14px;color:var(--muted)}
     <div class="path"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#3fe08f"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#0a1a12" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><p><b>Vem de outra área</b> e quer migrar para os atendimentos clínicos.</p></div>
     <div class="path"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#3fe08f"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#0a1a12" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><p><b>Depende só de indicação</b> e quer que as redes sociais tragam pacientes de forma constante.</p></div>
    </div>
-   <a class="cta neon" href="https://form.respondi.app/nxHviTkK" data-form data-ev="cta_hero">Quero aplicar <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="#0a1a12" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-   <p class="micro">Leva cerca de 2 minutos. A nossa equipe lê cada aplicação.</p>
-   <ul class="creds"><li><b>7 anos</b> no digital</li><li><b>1.500+</b> alunas</li><li><b>MBA</b> na USP em negócios digitais e IA</li></ul>
   </div>
  </div>
 </section>
@@ -316,6 +325,7 @@ footer{padding:26px 20px;text-align:center;font-size:14px;color:var(--muted)}
  </div>
 </section>
 </main>
+<div class="fix" id="fix"><a class="cta neon" href="https://form.respondi.app/nxHviTkK" data-form data-ev="cta_fixo">Quero aplicar <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="#0a1a12" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
 
 <footer>Psicologia em Doses · Nathália Andrade</footer>
 
@@ -343,8 +353,10 @@ if(tr){
  tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(i+1);rest()}if(e.key==='ArrowLeft'){go(i-1);rest()}});
  mark();play();
 }
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const fx=document.getElementById('fix'),hc=document.querySelector('[data-ev="cta_hero"]'),fc=document.querySelector('[data-ev="cta_final"]');
+if(fx&&hc&&'IntersectionObserver' in window){let pastHero=false,atEnd=false;const upd=()=>fx.classList.toggle('on',pastHero&&!atEnd&&innerWidth<860);
+ new IntersectionObserver(es=>{const e=es[0];pastHero=!e.isIntersecting&&e.boundingClientRect.top<0;upd()}).observe(hc);
+ if(fc)new IntersectionObserver(es=>{atEnd=es[0].isIntersecting;upd()}).observe(fc);addEventListener('resize',upd)}
 const fmt=n=>n.toLocaleString('pt-BR');
 const co=new IntersectionObserver(es=>es.forEach(e=>{
  if(!e.isIntersecting)return;co.unobserve(e.target);
