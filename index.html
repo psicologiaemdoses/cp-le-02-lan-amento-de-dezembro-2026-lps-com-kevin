@@ -245,7 +245,7 @@ footer{padding:26px 20px 110px;text-align:center;font-size:14px;color:var(--mute
   </ul>
   <div class="cost rv">
    <p class="k">Quanto custa adiar</p>
-   <h3 class="serif">A diferença entre R$ 4 mil e R$ 10 mil por mês.</h3>
+   <h3 class="serif">A diferença entre R$&nbsp;4&nbsp;mil e R$&nbsp;10&nbsp;mil por mês.</h3>
    <div class="calc">
     <div><span>R$ 4 mil por mês</span><strong class="serif">R$ 48 mil</strong><small>em 12 meses</small></div>
     <div class="hi"><span>R$ 10 mil por mês</span><strong class="serif">R$ 120 mil</strong><small>em 12 meses</small></div>
@@ -364,15 +364,7 @@ if(fx&&hc&&'IntersectionObserver' in window){let past=false;const vis=new Set();
  new IntersectionObserver(es=>{const e=es[0];past=!e.isIntersecting&&e.boundingClientRect.top<0;upd()}).observe(hc);
  const ob=new IntersectionObserver(es=>{es.forEach(e=>{e.isIntersecting?vis.add(e.target):vis.delete(e.target)});upd()});
  document.querySelectorAll('main .cta').forEach(a=>{if(a!==hc)ob.observe(a)});addEventListener('resize',upd)}
-const fmt=n=>n.toLocaleString('pt-BR');
-const co=new IntersectionObserver(es=>es.forEach(e=>{
- if(!e.isIntersecting)return;co.unobserve(e.target);
- const el=e.target,to=+el.dataset.n,p=el.dataset.p||'';if(still)return;
- const t0=performance.now(),d=1400;
- const tick=t=>{const k=Math.max(0,Math.min(1,(t-t0)/d));el.textContent=fmt(Math.round(to*(1-Math.pow(1-k,3))))+p;if(k<1)requestAnimationFrame(tick)};
- requestAnimationFrame(tick);
-}),{threshold:.6});
-document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
+
 document.querySelectorAll('[data-ev]').forEach(a=>a.addEventListener('click',()=>{(window.dataLayer=window.dataLayer||[]).push({event:'clique_aplicar',local:a.dataset.ev})}));
 }
 </script>
